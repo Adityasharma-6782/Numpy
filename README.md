@@ -27,28 +27,6 @@ The goal of this repository is to strengthen Python and Data Science fundamental
 
 ---
 
-## 📂 Project Structure
-
-```text
-numpy-practice/
-│
-├── basics/
-│   ├── array_creation.py
-│   ├── indexing.py
-│   └── slicing.py
-│
-├── operations/
-│   ├── arithmetic.py
-│   ├── statistics.py
-│   └── broadcasting.py
-│
-├── projects
-│
-└── README.md
-```
-
----
-
 ## ⚙️ Installation
 
 ### Clone the Repository
